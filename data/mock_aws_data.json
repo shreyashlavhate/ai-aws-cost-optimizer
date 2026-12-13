@@ -1,0 +1,10 @@
+{
+  "unattached_ebs_volumes": [
+    {"VolumeId": "vol-0123456789abcdef0", "Size": 500, "State": "available", "CreateTime": "2023-01-15T10:00:00Z", "VolumeType": "gp3"},
+    {"VolumeId": "vol-0abcdef1234567890", "Size": 1000, "State": "available", "CreateTime": "2022-11-20T14:30:00Z", "VolumeType": "io1"}
+  ],
+  "idle_ec2_instances": [
+    {"InstanceId": "i-0987654321fedcba0", "InstanceType": "m5.4xlarge", "State": "running", "CPUUtilization": "1.5%", "LaunchTime": "2023-05-10T08:00:00Z"},
+    {"InstanceId": "i-0fedcba9876543210", "InstanceType": "c5.2xlarge", "State": "running", "CPUUtilization": "0.8%", "LaunchTime": "2023-06-12T12:00:00Z"}
+  ]
+}
